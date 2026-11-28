@@ -2,6 +2,12 @@
 
 A Claude Code mod that lets you watch your agents work. It adds a progress band above the prompt and an **Agents** panel listing Main and every sub-agent: what each is doing, its model, tokens, estimated cost and progress, each drawn as a small pixel mascot.
 
+Three sub-agents at work in the Agents panel: their bubbles say what each is doing, one card's Files pane fills in, and all three raise their flags when they finish.
+
+<img src="docs/crew-demo.gif" width="400" alt="Three sub-agents running side by side in the Crew Agents panel, then finishing with flags and success bubbles">
+
+[Watch it as a video](docs/crew-demo.mp4) (32 seconds).
+
 In the Claude app, the Agents panel docks beside the transcript:
 
 ![The band above the prompt and the docked Agents panel in the Claude app, with two sub-agents running](docs/crew-desktop-preview.png)
